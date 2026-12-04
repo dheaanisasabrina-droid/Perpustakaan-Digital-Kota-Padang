@@ -193,3 +193,52 @@ footer a {
     font-size: 13px;
     color: #b3a898;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: #4b1008;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: #ffcc33;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.bagian-menu {
+    padding: 40px 5%;
+    margin: 20px auto;
+    scroll-margin-top: 80px;
+}
+
+.bagian-menu h2 {
+    color: #6b160c;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.bagian-menu p {
+    line-height: 1.8;
+}
+
+.bagian-menu a {
+    color: #9b2515;
+    font-weight: bold;
+}
